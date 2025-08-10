@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:my_stocks/data/models/yahoo_chart_response.dart';
 import 'package:provider/provider.dart';
 import '../logic/chart_controller.dart';
 import '../logic/indicators.dart';

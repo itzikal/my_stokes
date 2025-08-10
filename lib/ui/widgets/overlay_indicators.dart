@@ -69,7 +69,7 @@ class _OverlayPainter extends CustomPainter {
         if (v == null) continue;
         final x = left + i * stepX;
         final y = top + (maxP - v) * scaleY;
-        if (!started) { path.moveTo(x, y); started = True; } else { path.lineTo(x, y); }
+        if (!started) { path.moveTo(x, y); started = true; } else { path.lineTo(x, y); }
       }
       final p = Paint()
         ..style = PaintingStyle.stroke

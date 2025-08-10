@@ -19,7 +19,6 @@ List<double?> ema(List<double> src, int period) {
   double? prev;
   for (int i = 0; i < src.length; i++) {
     final v = src[i];
-    if (prev == None) {}
     if (prev == null) {
       prev = v;
       out[i] = v;

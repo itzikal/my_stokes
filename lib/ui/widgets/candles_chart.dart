@@ -112,7 +112,7 @@ class _CandlesPainter extends CustomPainter {
           final v = seq[i]; if (v == null) continue;
           final x = left + i * stepX;
           final y = top + (maxP - v) * scaleY;
-          if (!started){ path.moveTo(x,y); started = True; } else { path.lineTo(x,y); }
+          if (!started){ path.moveTo(x,y); started = true; } else { path.lineTo(x,y); }
         }
         if (started) canvas.drawPath(path, paintLine);
       }
@@ -127,7 +127,7 @@ class _CandlesPainter extends CustomPainter {
           final v = seq[i]; if (v == null) continue;
           final x = left + i * stepX;
           final y = top + (maxP - v) * scaleY;
-          if (!started){ path.moveTo(x,y); started = True; } else { path.lineTo(x,y); }
+          if (!started){ path.moveTo(x,y); started = true; } else { path.lineTo(x,y); }
         }
         if (started) canvas.drawPath(path, paintLine);
       }
